@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindME - Report an Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="index.html">
+            <img src="logo.png" alt="FindME Logo">
+            <h2>FindME</h2>
+        </a>
+                <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="items.html">Lost &amp; Found</a>
+            <a href="gallery.html">Past Items</a>
+            <a href="about.html">About</a>
+            <button type="button" class="notification-button" id="notificationButton" aria-label="Open notifications">
+                Notifications <span id="notificationCount" class="notification-count">0</span>
+            </button>
+        
+    </nav>
+    <main>
+        <section class="page-title">
+            <h1>Report an Item</h1>
+            <p>Help us find missing belongings around the campus.</p>
+        </section>
+        <section class="report-section">
+
+            <div class="report-box">
+                <h2>Item Information</h2>
+                <form id="reportForm">
+                     <label for="studentName">Student Name</label>
+
+                    <input
+                        id="studentName"
+                        name="studentName"
+                        type="text"
+                        maxlength="100"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="type">Report Type</label>
+                    <select id="type" name="type" required>
+                        <option value="">Select Report Type</option>
+                        <option value="Lost">Lost Item</option>
+                        <option value="Found">Found Item</option>
+                    </select>
+                    <label for="itemName">Item Name</label>
+
+                    <input
+                        id="itemName"
+                        name="itemName"
+                        type="text"
+                        maxlength="80"
+                        placeholder="Enter item name"
+                        required
+                    >
+                    <label for="description">Item Description</label>
+                    <textarea
+                        id="description" name="description"rows="4" maxlength="500"
+                        placeholder="Describe the item..."
+                        required
+                    ></textarea>
+                    <label for="location">Location</label>
+                    <input
+                        id="location"
+                        name="location"
+                        type="text"
+                        maxlength="120"
+                        placeholder="Where was it lost or found?"
+                        required
+                    >
+                    <label for="date">Date</label>
+
+                    <input
+                        id="date"
+                        name="date"
+                        type="date"
+                        required
+                    >
+                    <label for="proofPhoto">Upload Photo Proof (Optional)</label>
+                    <input id="proofPhoto" name="proofPhoto" type="file" accept="image/*">
+                    <p class="upload-note">You can attach one photo to help identify the item.</p>
+                   
+                    <button type="submit" class="full-button">
+                        Submit Report
+                    </button>
+
+                    <a href="items.html" class="cancel-btn">
+                        Cancel
+                    </a>
+
+                </form>
+
+                <p
+                    id="formMessage"
+                    class="form-message"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+        </div>
+        </section>
+    </main>
+    <section id="notificationPanel" class="notification-panel" hidden aria-label="Notifications">
+        <div class="notification-panel-heading">
+            <h2>Notifications</h2>
+            <button type="button" id="closeNotifications" class="notification-close">Close</button>
+        </div>
+        <div id="notificationList"></div>
+        <button type="button" id="markNotificationsRead" class="notification-read">Mark all as read</button>
+    </section>
+    <footer>
+        <p>© 2026 FindME | School Campus Lost and Found</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

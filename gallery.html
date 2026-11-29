@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindME - Past Items</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="index.html">
+            <img src="logo.png" alt="FindME Logo">
+            <h2>FindME</h2>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="items.html">Lost &amp; Found</a>
+            <a class="active" href="gallery.html">Past Items</a>
+            <a href="about.html">About</a>
+
+            <button type="button" class="notification-button"
+                id="notificationButton" aria-label="Open notifications">
+                Notifications
+                <span id="notificationCount" class="notification-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="gallery-page">
+<h2>Gallery</h2>
+<div class="gallery-description">
+            <p>Explore our collection of past lost and found items. Browse through the gallery to see items that have been reported and their current status.</p>
+        </div>
+    <div class="gallery-grid" id="galleryContainer">
+        <div class="gallery-card">
+            <img src="bag.jpg"
+                 alt="Backpack placeholder">
+            <h3>Backpack</h3>
+            <p>Backpack of Bobet aka mama</p>
+            <p class="status">Lost</p>
+        </div>
+
+      
+        <div class="gallery-card">
+            <img src="ball.jpg"
+                 alt="basketball placeholder">
+            <h3>Basketball </h3>
+            <p>Ball of Jordan Baterbonia</p>
+            <p class="status">Found</p>
+        </div>
+        <div class="gallery-card">
+            <img src="jtech.jpg"
+                 alt="ballpen">
+            <h3>JTech Ballpen</h3>
+            <p>Ballpen of Kerwin Noha</p>
+            <p class="status">Lost</p>
+        </div>
+
+    </div>
+
+    <p id="galleryEmpty" class="notification-empty" hidden>
+        No uploaded items yet.
+    </p>
+
+</section>
+    </main>
+
+    <section id="notificationPanel" class="notification-panel"
+        hidden aria-label="Notifications">
+
+        <div class="notification-panel-heading">
+            <h2>Notifications</h2>
+            <button type="button" id="closeNotifications"
+                class="notification-close">Close</button>
+        </div>
+
+        <div id="notificationList"></div>
+
+        <button type="button" id="markNotificationsRead"
+            class="notification-read">Mark all as read</button>
+
+    </section>
+
+    <footer>
+        <p>© 2026 FindME | School Campus Lost and Found</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

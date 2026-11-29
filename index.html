@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindME - Campus Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a class="logo" href="index.html">
+            <img src="logo.png" alt="FindME Logo">
+            <h2>FindME</h2>
+        </a>
+
+        <div class="nav-links">
+            <a class="active" href="index.html">Home</a>
+            <a href="items.html">Lost &amp; Found</a>
+            <a href="gallery.html">Past Items</a>
+            <a href="about.html">About</a>
+
+            <button type="button" class="notification-button"
+                id="notificationButton" aria-label="Open notifications">
+                Notifications
+                <span id="notificationCount" class="notification-count">0</span>
+            </button>
+
+    </nav>
+
+
+    <main>
+        <section class="hero">
+            <span class="eyebrow">
+                Campus Lost and Found
+            </span>
+            <h1>Welcome to FindME!</h1>
+
+            <h3>School Campus Lost and Found System</h3>
+            <p>
+                Lost something inside the campus? FindME helps students
+                and school staff find and return their missing belongings.
+            </p>
+
+            <div class="hero-actions">
+
+                <a class="button" href="items.html">
+                    Browse Items
+                </a>
+
+                <a class="button button-light" href="report.html">
+                    Report an Item
+                </a>
+            </div>
+        </section>
+        <section class="home-stickers" aria-label="FindME decorations">
+
+            <span class="sticker">🔎 Find it!</span>
+
+            <span class="sticker">🎒 Lost something?</span>
+
+            <span class="sticker">💡 Help a friend</span>
+
+        </section>
+
+        <section class="home-video-section">
+
+            <!-- LEFT SIDE: TEXT -->
+            <div class="video-text">
+
+                <span class="eyebrow">
+                    ABOUT FINDME
+                </span>
+
+                <h2>Get to Know FindME</h2>
+
+                <p>
+                    Lost something inside the campus?
+                    FindME helps students and school staff
+                    report, search and recover missing belongings.
+                </p>
+
+                <p>
+                    Watch our introduction video to learn
+                    how our Lost and Found system works!
+                </p>
+
+            </div>
+            <div class="home-video-container">
+
+                <!-- Replace the video filename with your own later -->
+
+                <video controls poster="loggo.jpg">
+
+                    <source src="findme-introduction.mp4" type="video/mp4">
+
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+
+        <!-- HOW FINDME WORKS -->
+        <section class="how">
+
+            <h2>How FindME Works</h2>
+
+            <div class="how-grid">
+
+                <article>
+
+                    <div class="step">1</div>
+
+                    <h3>Report</h3>
+
+                    <p>
+                        Submit information about an item you lost or found.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <div class="step">2</div>
+
+                    <h3>Browse</h3>
+
+                    <p>
+                        Check the listings and look for items that match.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <div class="step">3</div>
+
+                    <h3>Recover</h3>
+
+                    <p>
+                        Use the item details to help arrange its return.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- NOTIFICATION PANEL -->
+    <section id="notificationPanel"
+        class="notification-panel"
+        hidden
+        aria-label="Notifications">
+
+        <div class="notification-panel-heading">
+
+            <h2>Notifications</h2>
+
+            <button type="button"
+                id="closeNotifications"
+                class="notification-close">
+                Close
+            </button>
+
+        </div>
+
+        <div id="notificationList"></div>
+
+        <button type="button"
+            id="markNotificationsRead"
+            class="notification-read">
+            Mark all as read
+        </button>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 FindME | School Campus Lost and Found</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
