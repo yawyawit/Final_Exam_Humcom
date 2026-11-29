@@ -126,25 +126,5 @@ BEM modifiers: Not yet implemented
 **Live Website:** https://yawyawit.github.io/Final_Exam_Humcom/  
 **GitHub Repository:** https://github.com/yawyawit/Final_Exam_Humcom
 
-Final_Exam_Humcom/
-│
-├── index.html
-├── items.html
-├── report.html
-├── gallery.html
-├── about.html
-│
-├── style.css
-├── script.js
-│
-├── logo.png
-├── campus-bg.jpg
-├── bag.jpg
-├── ball.jpg
-├── iphone.jpg
-├── jtech.jpg
-├── loggo.jpg
-├── water.jpg
-├── findme-introduction.mp4
-│
-├── HANDOFF.md
+<img width="217" height="456" alt="image" src="https://github.com/user-attachments/assets/e5a3dbe8-b20e-4bfd-ae87-aec30c52ff54" />
+
