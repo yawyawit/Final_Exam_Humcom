@@ -1,18 +1,150 @@
-FindME Upgraded Project
+Project Handoff: FindME — Campus Lost and Found
 
-Included:
-- Existing pages and original style.css colors retained; new CSS rules are appended.
-- Notification panel for new Lost and Found reports (stored in this browser using localStorage).
-- Optional photo proof upload on the Report page; uploaded image is shown in item details.
-- Two new pages: Videos and Past Items gallery.
-- Decorative home-page stickers.
+1. Architectural Logic 
+Design Choice
+FindME uses CSS Grid and Flexbox to organize its website layout. CSS Grid is used for layouts that require multiple rows and columns, while Flexbox is used for aligning elements in a single direction.
 
-To use:
-1. Keep all HTML, CSS, and JS files in the same folder.
-2. Keep your existing logo.png and campus-bg.jpg in this folder too.
-3. Open index.html with Live Server in VS Code.
-4. To add your own video, replace the placeholder in videos.html with your video element or embed.
-5. To add gallery photos, replace each gallery-image-placeholder div in gallery.html with an img tag.
+These layout methods help keep the website organized and responsive on different screen sizes.
+Why I chose these layouts
+- CSS Grid helps organize item cards and gallery content.
+- Flexbox helps align navigation links, buttons, and other interface elements.
+- Both methods make the layout easier to maintain without relying on fixed positioning.
 
-Important:
-This is a front-end school-project version. Reports, notifications, and uploaded photos are saved only in the same browser/device using localStorage. They are not shared between different students/devices. A real campus-wide notification system needs a backend/database and user accounts.
+Structural Flow
+The website follows a consistent structure:
+
+1. Header – Contains the FindME logo and navigation menu.
+2. Navigation – Provides access to Home, Lost & Found, Past Items, and About.
+3. Main Content – Displays the page's main information, forms, item listings, or gallery.
+4. Footer – Contains additional website information and contact details.
+
+The structure uses HTML5 semantic elements where appropriate to make the content easier to understand and maintain.
+
+2. Design Token System (Exam Criteria: 12 pts)
+
+## Color Palette
+The website uses a consistent color palette to maintain its visual identity.
+
+- Primary Color: #c62828
+- Secondary Color: #3b3b3b
+- Background Color: #f4f4f4
+- Text Color: #3b3b3b
+- Accent Color: #e53935
+
+Other colors used include:
+- #ffffff – White
+- #666666 – Secondary text
+- #268052 – Success/found status
+- #b32626 – Lost status
+
+##Typography
+-Main Font: Arial, sans-serif
+-Heading Sizes: H1 uses 25px for page titles and 30px–42px for the homepage hero heading. Other headings have different sizes depending on their sections.
+-Body Text Size: 16px default, with some sections using 12px–14px.
+-Navigation Text Size: 16px on desktop and 14px on smaller screens.
+
+#Spacing System
+The website uses different padding, margins, and gaps to maintain proper spacing between its components.
+-Small Spacing: 8px
+-Medium Spacing: 15px–20px
+-Large Spacing: 30px–40px
+-These values are currently applied directly in the CSS rather than through reusable CSS custom properties.
+
+#System Proof
+The style.css file contains the main visual styles of the website, including its colors, typography, spacing, backgrounds, and component layouts. Consistent values help maintain the website's overall appearance across its different pages.
+
+## 3. Responsive Fluidity 
+### Mobile Breakpoint (< 768px)
+The mobile layout is designed for smaller screens. Navigation, item cards, forms, and content sections adjust to fit the available screen width.
+
+### Tablet Breakpoint (768px–1024px)
+The tablet layout provides more space for content while maintaining proper alignment and readability.
+
+### Desktop Breakpoint (> 1024px)
+The desktop layout uses the available screen space to display the navigation, content sections, and item cards in an organized arrangement.
+
+### Fluidity Check
+The website should maintain its layout without unwanted horizontal scrolling across screen sizes from 320px to 1920px.
+Responsive behavior is handled through CSS media queries and flexible layout properties.
+
+## 4. Accessibility & Performance 
+
+### Lighthouse Accessibility Score
+Final Accessibility Score: 100/100
+
+### Accessibility Compliance
+The following accessibility practices are used or will be verified:
+
+- Descriptive `alt` attributes for images.
+- Appropriate `aria-label` attributes for navigation elements.
+- Semantic HTML5 elements such as `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer>`.
+- Clear labels for form inputs.
+- Readable text and sufficient color contrast.
+- Proper heading hierarchy.
+
+### Performance Audit
+The website is tested using Google Chrome Lighthouse to evaluate accessibility and overall performance.
+
+### Lighthouse Screenshot
+![Lighthouse Score Snapshot](assets/images/audit.png)
+<img width="551" height="907" alt="lighthouse Screenshot" src="https://github.com/user-attachments/assets/a5d9a5e9-556c-40e9-8524-164ff5d5692a" />
+
+## 5. BEM Component Index
+Navigation
+Description: Contains the main website navigation and logo.
+Related classes: .logo, .nav-links
+BEM elements: Not yet implemented
+BEM modifiers: Not yet implemented
+
+Item Cards
+Description: Displays lost and found item information.
+Related classes: .card, .status, .status-lost, .status-found
+BEM elements: Not yet implemented
+BEM modifiers: Not yet implemented
+
+Report Form
+Description: Allows users to submit lost or found item reports.
+Related classes: .report-section, .report-box, .button, .cancel-btn, .form-message, .proof-preview, .upload-note
+BEM elements: Not yet implemented
+BEM modifiers: Not yet implemented
+
+Gallery
+Description: Displays previously reported items.
+Related classes: .gallery-grid, .gallery-card, .gallery-image-placeholder, .gallery-uploaded-image
+BEM elements: Not yet implemented
+BEM modifiers: Not yet implemented
+
+Notifications
+Description: Displays notifications related to website activities.
+Related classes: .notification-button, .notification-count, .notification-panel, .notification-panel-heading, .notification-item, .notification-empty, .notification-close
+
+BEM elements: Not yet implemented
+BEM modifiers: Not yet implemented
+
+
+**Project:** FindME — Campus Lost and Found  
+**Live Website:** https://yawyawit.github.io/Final_Exam_Humcom/  
+**GitHub Repository:** https://github.com/yawyawit/Final_Exam_Humcom
+
+Final_Exam_Humcom/
+│
+├── index.html
+├── items.html
+├── report.html
+├── gallery.html
+├── about.html
+│
+├── style.css
+├── script.js
+│
+├── logo.png
+├── campus-bg.jpg
+├── bag.jpg
+├── ball.jpg
+├── iphone.jpg
+├── jtech.jpg
+├── loggo.jpg
+├── water.jpg
+├── findme-introduction.mp4
+│
+├── HANDOFF.md
