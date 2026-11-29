@@ -1,5 +1,5 @@
-Project Handoff: FindME — Campus Lost and Found
-
+**Project Handoff: FindME — Campus Lost and Found
+**
 1. Architectural Logic 
 Design Choice
 FindME uses CSS Grid and Flexbox to organize its website layout. CSS Grid is used for layouts that require multiple rows and columns, while Flexbox is used for aligning elements in a single direction.
@@ -20,7 +20,7 @@ The website follows a consistent structure:
 
 The structure uses HTML5 semantic elements where appropriate to make the content easier to understand and maintain.
 
-2. Design Token System (Exam Criteria: 12 pts)
+2. Design Token System 
 
 ## Color Palette
 The website uses a consistent color palette to maintain its visual identity.
