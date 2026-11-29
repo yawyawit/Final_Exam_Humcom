@@ -70,7 +70,7 @@ Responsive behavior is handled through CSS media queries and flexible layout pro
 ## 4. Accessibility & Performance 
 
 ### Lighthouse Accessibility Score
-Final Accessibility Score: 100/100
+Final Accessibility Score: 95/100
 
 ### Accessibility Compliance
 The following accessibility practices are used or will be verified:
