@@ -128,3 +128,13 @@ BEM modifiers: Not yet implemented
 
 <img width="217" height="456" alt="image" src="https://github.com/user-attachments/assets/e5a3dbe8-b20e-4bfd-ae87-aec30c52ff54" />
 
+FindME – Project Handoff Project Overview FindME is a school-campus Lost and Found website designed to help students and school staff report, browse, and recover misplaced belongings around campus.
+
+The project is a front-end website built with HTML, CSS, and JavaScript. It currently uses browser localStorage to save submitted reports. Pages
+
+Home (index.html) – Introduces FindME and explains the three-step process: Report, Browse, and Recover. Includes links to browse listings and report an item.
+Lost & Found (items.html) – Displays listings, search, type filtering (All, Lost, Found), View Details popups, and Delete Report buttons for user-submitted listings.
+Report (report.html) – Form for submitting Lost or Found reports. Fields include report type, item name, description, location, date, and student name.
+About (about.html) – Information about the website and its purpose. Files
+index.html – Home page
+gallery.html - list of past items images
